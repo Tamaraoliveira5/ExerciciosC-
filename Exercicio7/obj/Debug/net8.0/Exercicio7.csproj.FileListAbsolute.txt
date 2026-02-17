@@ -1,0 +1,14 @@
+C:\ADA\C#\Exercicios\Exercicio1\Exercicio7\Exercicio7\obj\Debug\net8.0\Exercicio7.GeneratedMSBuildEditorConfig.editorconfig
+C:\ADA\C#\Exercicios\Exercicio1\Exercicio7\Exercicio7\obj\Debug\net8.0\Exercicio7.AssemblyInfoInputs.cache
+C:\ADA\C#\Exercicios\Exercicio1\Exercicio7\Exercicio7\obj\Debug\net8.0\Exercicio7.AssemblyInfo.cs
+C:\ADA\C#\Exercicios\Exercicio1\Exercicio7\Exercicio7\obj\Debug\net8.0\Exercicio7.csproj.CoreCompileInputs.cache
+C:\ADA\C#\Exercicios\Exercicio1\Exercicio7\Exercicio7\bin\Debug\net8.0\Exercicio7.exe
+C:\ADA\C#\Exercicios\Exercicio1\Exercicio7\Exercicio7\bin\Debug\net8.0\Exercicio7.deps.json
+C:\ADA\C#\Exercicios\Exercicio1\Exercicio7\Exercicio7\bin\Debug\net8.0\Exercicio7.runtimeconfig.json
+C:\ADA\C#\Exercicios\Exercicio1\Exercicio7\Exercicio7\bin\Debug\net8.0\Exercicio7.dll
+C:\ADA\C#\Exercicios\Exercicio1\Exercicio7\Exercicio7\bin\Debug\net8.0\Exercicio7.pdb
+C:\ADA\C#\Exercicios\Exercicio1\Exercicio7\Exercicio7\obj\Debug\net8.0\Exercicio7.dll
+C:\ADA\C#\Exercicios\Exercicio1\Exercicio7\Exercicio7\obj\Debug\net8.0\refint\Exercicio7.dll
+C:\ADA\C#\Exercicios\Exercicio1\Exercicio7\Exercicio7\obj\Debug\net8.0\Exercicio7.pdb
+C:\ADA\C#\Exercicios\Exercicio1\Exercicio7\Exercicio7\obj\Debug\net8.0\Exercicio7.genruntimeconfig.cache
+C:\ADA\C#\Exercicios\Exercicio1\Exercicio7\Exercicio7\obj\Debug\net8.0\ref\Exercicio7.dll
